@@ -1,0 +1,39 @@
+{
+  "name": "cricket-identity",
+  "version": "1.0.0",
+  "description": "Shared cricket player-name normalization and fuzzy matching — the single source of truth for identity resolution across wwc-draft and cricket-auction-helper.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test"
+  },
+  "keywords": [
+    "cricket",
+    "fuzzy-matching",
+    "name-matching",
+    "identity"
+  ],
+  "author": "Nishant Singodia",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nishantsingodia/cricket-identity.git"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
